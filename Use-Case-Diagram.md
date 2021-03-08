@@ -1,1 +1,1 @@
-place diagram here
+[[/Images/CaseDiagram.png]]
